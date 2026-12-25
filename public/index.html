@@ -1,77 +1,65 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MYDON - Mi página web</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #101827;
-      color: white;
-      text-align: center;
-    }
-
-    header {
-      padding: 25px;
-      background: #080e19;
-    }
-
-    header h1 {
-      font-size: 38px;
-      margin: 0;
-      color: #55c8ff;
-    }
-
-    main {
-      padding: 90px 20px;
-    }
-
-    main h2 {
-      font-size: 42px;
-    }
-
-    main p {
-      font-size: 19px;
-      color: #cbd5e1;
-    }
-
-    a {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 15px 28px;
-      background: #1689e8;
-      color: white;
-      text-decoration: none;
-      border-radius: 8px;
-    }
-
-    footer {
-      padding: 25px;
-      color: #94a3b8;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GRANDEZA | Ropa</title>
+<meta name="description" content="GRANDEZA: sudaderas y chaquetas de diseño propio.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="topbar">Envío gratis desde 60 € · Edición limitada</div>
+<header>
+  <a class="logo" href="#">GRANDEZA</a>
+  <nav>
+    <button class="nav-btn active" data-filter="todo">Todo</button>
+    <button class="nav-btn" data-filter="sudadera">Sudaderas</button>
+    <button class="nav-btn" data-filter="chaqueta">Chaquetas</button>
+  </nav>
+  <button id="cart-btn" aria-label="Carrito">Carrito (<span id="cart-count">0</span>)</button>
+</header>
 
-  <header>
-    <h1>MYDON</h1>
-  </header>
+<section class="hero">
+  <img src="img/chaqueta-frente.jpg" alt="Chaqueta GRANDEZA">
+  <div class="hero-text">
+    <h1>Colección Oro Negro</h1>
+    <p>Sudaderas y chaquetas con detalles dorados.</p>
+    <a class="btn" href="#catalogo">Ver prendas</a>
+  </div>
+</section>
 
-  <main>
-    <h2>¡Bienvenido a GRANDEZA!</h2>
-    <p>Estamos preparando nuestra nueva página web.</p>
-    <a href="mailto:hola@mydon.es">Contactar</a>
-  </main>
+<main id="catalogo">
+  <h2 id="titulo">Todas las prendas</h2>
+  <p id="contador" class="muted"></p>
+  <div id="grid" class="grid"></div>
+</main>
 
-  <footer>
-    © 2026 MYDON - Todos los derechos reservados
-  </footer>
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <button id="close-modal" class="close">&times;</button>
+    <div class="modal-img"><img id="m-img" src="" alt=""><div id="m-thumbs" class="thumbs"></div></div>
+    <div class="modal-info">
+      <h3 id="m-name"></h3>
+      <p id="m-price" class="price"></p>
+      <p id="m-desc" class="muted"></p>
+      <p class="label">Talla</p>
+      <div id="m-sizes" class="sizes"></div>
+      <button id="m-add" class="btn full">Añadir al carrito</button>
+      <p id="m-msg" class="muted"></p>
+    </div>
+  </div>
+</div>
 
+<aside id="cart" class="cart hidden">
+  <div class="cart-head"><h3>Tu carrito</h3><button id="close-cart" class="close">&times;</button></div>
+  <div id="cart-items"></div>
+  <p class="total">Total: <span id="cart-total">0,00 €</span></p>
+  <a id="checkout" class="btn full" href="#">Pedir por email</a>
+</aside>
+
+<footer>
+  <p>© 2026 GRANDEZA · <a href="mailto:hola@mydon.es">hola@mydon.es</a></p>
+</footer>
+<script src="app.js"></script>
 </body>
 </html>

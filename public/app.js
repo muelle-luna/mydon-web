@@ -9,7 +9,7 @@ const PRODUCTS = [
    imgs:["img/chaqueta-frente.jpg","img/chaqueta-detalle1.jpg","img/chaqueta-espalda.jpg"]}
 ];
 
-const EMAIL = "hola@mydon.es";
+const EMAIL = "grandeza";
 const eur = n => n.toFixed(2).replace(".", ",") + " \u20ac";
 let filter = "todo", current = null, size = null;
 let cart = JSON.parse(localStorage.getItem("cart") || "[]");

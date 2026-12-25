@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MYDON - Mi página web</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 25px;
+      background: #080e19;
+    }
+
+    header h1 {
+      font-size: 38px;
+      margin: 0;
+      color: #55c8ff;
+    }
+
+    main {
+      padding: 90px 20px;
+    }
+
+    main h2 {
+      font-size: 42px;
+    }
+
+    main p {
+      font-size: 19px;
+      color: #cbd5e1;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 28px;
+      background: #1689e8;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+
+    footer {
+      padding: 25px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MYDON</h1>
+  </header>
+
+  <main>
+    <h2>¡Bienvenido a MYDON!</h2>
+    <p>Estamos preparando nuestra nueva página web.</p>
+    <a href="mailto:hola@mydon.es">Contactar</a>
+  </main>
+
+  <footer>
+    © 2026 MYDON - Todos los derechos reservados
+  </footer>
+
+</body>
+</html>

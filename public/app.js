@@ -3,7 +3,7 @@ const PRODUCTS = [
    desc:"Sudadera negra oversize con logo dorado bordado y detalles de salpicadura dorada en mangas.",
    sizes:["S","M","L","XL"],
    imgs:["img/sudadera-frente.jpg","img/sudadera-espalda.jpg","img/sudadera-detalle1.jpg","img/sudadera-detalle2.jpg"]},
-  {id:2,cat:"chaqueta",name:"Camiseta fina GRANDEZA",price:13.50,
+  {id:2,cat:"camiseta",name:"Camiseta fina GRANDEZA",price:13.50,
    desc:"Chaqueta acolchada negra con capucha, cremalleras doradas y parche con el logo en la manga.",
    sizes:["S","M","L","XL"],
    imgs:["img/chaqueta-frente.jpg","img/chaqueta-detalle1.jpg","img/chaqueta-espalda.jpg"]}

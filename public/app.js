@@ -6,7 +6,7 @@ const PRODUCTS = [
   {id:2,cat:"camiseta",name:"Camiseta fina GRANDEZA",price:13.50,
    desc:"Chaqueta acolchada negra con capucha, cremalleras doradas y parche con el logo en la manga.",
    sizes:["S","M","L","XL"],
-   imgs:["img/camiseta-frente-espalda.jpg","img/chaqueta-detalle1.jpg","img/chaqueta-espalda.jpg"]}
+   imgs:["img/imagen.jpg","img/chaqueta-detalle1.jpg","img/chaqueta-espalda.jpg"]}
 ];
 
 const EMAIL = "grandeza";

@@ -3,8 +3,8 @@ const PRODUCTS = [
    desc:"Sudadera negra oversize con logo dorado bordado y detalles de salpicadura dorada en mangas.",
    sizes:["S","M","L","XL"],
    imgs:["img/sudadera-frente.jpg","img/sudadera-espalda.jpg","img/sudadera-detalle1.jpg","img/sudadera-detalle2.jpg"]},
-  {id:2,cat:"camiseta",name:"Camiseta fina GRANDEZA",price:13.50,
-   desc:"Chaqueta acolchada negra con capucha, cremalleras doradas y parche con el logo en la manga.",
+  {id:2,cat:"camiseta",name:"Camiseta fina GRANDEZA",price:16.50,
+   desc:"Camiseta manga corta. Equilibrio perfecto entre suavidad y ligereza. Tejido híbrido 40% de fibras sintéticas, que acompaña tus movimientos garantizando confort térmico y reduciendo la humedad en tus series.",
    sizes:["S","M","L","XL"],
    imgs:["img/image.jpg","img/4953122b9d104f30840ed9d56ed6e4df.jpg","img/e6f00f751e1e4a5b8afbd3f8d9ece179.jpg"]}
 ];

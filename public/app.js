@@ -1,5 +1,5 @@
 const PRODUCTS = [
-  {id:1,cat:"sudadera",name:"Sudadera GRANDEZA Oro Negro",price:59.90,
+  {id:1,cat:"sudadera",name:"Sudadera GRANDEZA Oro Negro",price:29,99,
    desc:"Sudadera negra oversize con logo dorado bordado y detalles de salpicadura dorada en mangas.",
    sizes:["S","M","L","XL"],
    imgs:["img/sudadera-frente.jpg","img/sudadera-espalda.jpg","img/sudadera-detalle1.jpg","img/sudadera-detalle2.jpg"]},
